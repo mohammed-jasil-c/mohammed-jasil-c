@@ -94,9 +94,9 @@ Jul 2025 – Present
 
 <p align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=mohammed-jasil-c&show_icons=true&theme=tokyonight"/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?mohammed-jasil-c&layout=compact&theme=tokyonight"/>
 
 </p>
 
@@ -105,7 +105,7 @@ Jul 2025 – Present
 # 🔥 GitHub Streak
 
 <p align="center">
-<img src="https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=tokyonight"/>
+<img src="https://streak-stats.demolab.com/?user=mohammed-jasil-c&theme=tokyonight"/>
 </p>
 
 ---
@@ -113,7 +113,7 @@ Jul 2025 – Present
 # 📈 Contribution Graph
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mohammed-jasil-c&theme=tokyo-night"/>
 </p>
 
 ---
@@ -121,7 +121,7 @@ Jul 2025 – Present
 # 🐍 Contribution Snake
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg"/>
+<img src="https://raw.githubusercontent.com/mohammed-jasil-c/mohammed-jasil-c/output/github-contribution-grid-snake.svg"/>
 </p>
 
 ---
@@ -130,7 +130,7 @@ Jul 2025 – Present
 
 <p align="center">
 
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/mohammed-jasil-c">
 <img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github"/>
 </a>
 
